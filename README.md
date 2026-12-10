@@ -24,6 +24,7 @@ To guarantee compilation and execution with **zero errors**, ensure the followin
 ### Option A: Windows Command Prompt (MinGW-w64)
 1. Place all project files in a space-free folder such as `C:\CSC8530` and navigate there:
    ```cmd
+   mkdir C:\CSC8530
    cd /d C:\CSC8530
    ```
 2. Ensure GCC is in your `PATH` (adjust path if installed elsewhere) and create a space-free temp folder:
