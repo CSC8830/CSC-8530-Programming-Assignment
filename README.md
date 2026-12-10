@@ -1,4 +1,4 @@
-# Parallel Dijkstra's Algorithm (OpenMP)
+# CSC 8530 Programming Assignment
 
 ---
 
