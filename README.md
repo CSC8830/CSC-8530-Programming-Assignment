@@ -53,7 +53,7 @@ To guarantee compilation and execution with **zero errors**, ensure the followin
    ```bash
    cd /path/to/project
    ```
-2. Compile both programs *(on macOS, replace `gcc` with Homebrew's `gcc-14` if Apple Clang lacks `-fopenmp`)*:
+2. Compile both programs (on macOS, replace `gcc` with Homebrew's `gcc-14` if Apple Clang lacks `-fopenmp`):
    ```bash
    gcc -O3 graph_generator.c -o graph_generator
    gcc -O3 -fopenmp dijkstra_openmp.c -o dijkstra_openmp
