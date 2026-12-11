@@ -13,7 +13,7 @@
 ## Prerequisites
 * **Compiler:** GCC with OpenMP support (`-fopenmp`)
   * **Linux / WSL:** `sudo apt update && sudo apt install -y build-essential`
-  * **Windows (MinGW-w64):** Install WinLibs GCC (`winget install -e --id BrechtSanders.WinLibs.POSIX.UCRT`) and ensure its `bin` folder (e.g., `C:\mingw64\bin`) is added to your system `PATH`. *(Note: On Windows, keep project and compiler paths free of spaces, such as `C:\CSC8530`.)*
+  * **Windows (MinGW-w64):** Install WinLibs GCC (`winget install -e --id BrechtSanders.WinLibs.POSIX.UCRT`) and ensure its `bin` folder (e.g., `C:\mingw64\bin`) is added to your system `PATH`. (Note: On Windows, keep project and compiler paths free of spaces, such as `C:\CSC8530`.)
   * **macOS:** `brew install gcc libomp`
 
 ---
