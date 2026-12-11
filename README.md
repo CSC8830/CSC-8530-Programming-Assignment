@@ -7,7 +7,6 @@
 * `dijkstra_openmp.c` — Sequential and OpenMP parallel implementations of Dijkstra's algorithm.
 * `graph_generator.c` — Random weighted, undirected graph generator.
 * `weighted_graph.txt`, `medium_graph.txt`, `large_graph.txt`, `xlarge_graph.txt` — Pre-generated test graphs.
-* `README.md` — Error-free setup, compilation, and execution guide.
 
 ---
 
