@@ -1,6 +1,7 @@
 # CSC 8530 Programming Assignment
-(For my assignment, I used the Windows Command Prompt)
 ---
+
+(For my assignment, I used the Windows Command Prompt.)
 
 ## Files Included
 * `dijkstra_openmp.c` — Sequential and OpenMP parallel implementations of Dijkstra's algorithm.
