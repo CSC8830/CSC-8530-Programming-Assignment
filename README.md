@@ -10,9 +10,17 @@
 
 ---
 
+## Prerequisites
+* **Compiler:** GCC with OpenMP support (`-fopenmp`)
+  * **Linux / WSL:** `sudo apt update && sudo apt install -y build-essential`
+  * **Windows (MinGW-w64):** Install WinLibs GCC (`winget install -e --id BrechtSanders.WinLibs.POSIX.UCRT`) and ensure its `bin` folder (e.g., `C:\mingw64\bin`) is added to your system `PATH`. *(Note: On Windows, keep project and compiler paths free of spaces, such as `C:\CSC8530`.)*
+  * **macOS:** `brew install gcc libomp`
+
+---
+
 ## Error-Prevention Checklist (Read Before Running)
 To guarantee compilation and execution with **zero errors**, ensure the following:
-1. **GCC with OpenMP Support:** Verify `gcc --version` works in your terminal.
+1. **GCC with OpenMP Support:** Verify `gcc --version` works in your terminal. 
 2. **No Spaces in Windows Paths:** If compiling on Windows with MinGW-w64, both the compiler directory (e.g., `C:\mingw64\bin`) and the project folder (e.g., `C:\CSC8530`) **must not contain spaces** (such as `C:\Users\First Last\...`), otherwise `ld.exe` will fail with a `file not recognized` linker error.
 3. **Graph Generator Node Limit:** Keep `num_nodes <= 46340` when calling `graph_generator` to prevent a 32-bit signed integer overflow (`num_nodes * (num_nodes - 1) / 2`) in the provided generator code.
 4. **Edge Count Limit:** Keep `num_edges <= num_nodes * (num_nodes - 1) / 2` and `num_nodes`, `num_edges`, `max_weight` all strictly positive (`> 0`).
