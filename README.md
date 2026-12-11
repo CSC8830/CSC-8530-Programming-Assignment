@@ -117,7 +117,7 @@ dijkstra_openmp.exe xlarge_graph.txt 0 8
 ---
 
 ## Expected Output Format
-* For graphs with **\(\le 50\) nodes**, all shortest distances from the source node are printed (`INF` if unreachable).
+* For graphs with **\(< 50\) nodes**, all shortest distances from the source node are printed (`INF` if unreachable).
 * For graphs with **\(> 50\) nodes**, the first 10 distances are displayed followed by the execution timing and speedup summary:
 
 ```text
