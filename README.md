@@ -1,5 +1,5 @@
 # CSC 8530 Programming Assignment
-
+(For my assignment, I used the Windows Command Prompt)
 ---
 
 ## Files Included
